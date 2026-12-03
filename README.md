@@ -10,10 +10,10 @@ number of cards wins.
 Correctly naming a song's artist and title earns a token, and tokens are spent
 to challenge another player's placement — so knowing the music pays off twice.
 
-Built on [`gameshell-framework`](https://github.com/gerp93/gameshell-framework),
+Built on [`gameshell-framework`](https://github.com/kvgenius/gameshell-framework),
 the same platform behind
-[`card-judge`](https://github.com/gerp93/card-judge) and
-[`timeline-trivia`](https://github.com/gerp93/timeline-trivia). This repo holds
+[`card-judge`](https://github.com/kvgenius/card-judge) and
+[`timeline-trivia`](https://github.com/kvgenius/timeline-trivia). This repo holds
 only the game; the framework owns accounts, lobbies, decks, chat, and the
 websocket hub.
 

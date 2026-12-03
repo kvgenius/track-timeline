@@ -6,9 +6,9 @@ that changes match the existing codebase. Match the surrounding code; do not
 introduce new styles, formatters, or abstractions.
 
 This repo shares its platform and style with
-[card-judge](https://github.com/gerp93/card-judge) and
-[timeline-trivia](https://github.com/gerp93/timeline-trivia) — all three
-consume [`gameshell-framework`](https://github.com/gerp93/gameshell-framework)
+[card-judge](https://github.com/kvgenius/card-judge) and
+[timeline-trivia](https://github.com/kvgenius/timeline-trivia) — all three
+consume [`gameshell-framework`](https://github.com/kvgenius/gameshell-framework)
 and read as one author's codebase. When in doubt, check how timeline-trivia
 does the same thing first — its rules (chronology, cards, decks, year
 ranges) are the closest ancestor of this game's.
